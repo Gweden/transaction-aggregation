@@ -1,0 +1,16 @@
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/bin/Debug/net8.0/TransactionAggregation.Application.deps.json
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/bin/Debug/net8.0/TransactionAggregation.Application.dll
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/bin/Debug/net8.0/TransactionAggregation.Application.pdb
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/bin/Debug/net8.0/TransactionAggregation.Domain.dll
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/bin/Debug/net8.0/TransactionAggregation.Domain.pdb
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.csproj.AssemblyReference.cache
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.AssemblyInfoInputs.cache
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.AssemblyInfo.cs
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.csproj.CoreCompileInputs.cache
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.sourcelink.json
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.csproj.CopyComplete
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.dll
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/refint/TransactionAggregation.Application.dll
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/TransactionAggregation.Application.pdb
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Application/obj/Debug/net8.0/ref/TransactionAggregation.Application.dll

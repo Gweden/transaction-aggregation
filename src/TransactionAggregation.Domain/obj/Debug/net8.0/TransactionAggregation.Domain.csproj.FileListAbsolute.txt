@@ -1,0 +1,12 @@
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/bin/Debug/net8.0/TransactionAggregation.Domain.deps.json
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/bin/Debug/net8.0/TransactionAggregation.Domain.dll
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/bin/Debug/net8.0/TransactionAggregation.Domain.pdb
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/TransactionAggregation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/TransactionAggregation.Domain.AssemblyInfoInputs.cache
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/TransactionAggregation.Domain.AssemblyInfo.cs
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/TransactionAggregation.Domain.csproj.CoreCompileInputs.cache
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/TransactionAggregation.Domain.sourcelink.json
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/TransactionAggregation.Domain.dll
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/refint/TransactionAggregation.Domain.dll
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/TransactionAggregation.Domain.pdb
+/home/evans-mashilo/repo/transaction-aggregation/src/TransactionAggregation.Domain/obj/Debug/net8.0/ref/TransactionAggregation.Domain.dll

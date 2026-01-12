@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TransactionAggregation.Application/1.0.0": {
+        "dependencies": {
+          "TransactionAggregation.Domain": "1.0.0"
+        },
+        "runtime": {
+          "TransactionAggregation.Application.dll": {}
+        }
+      },
+      "TransactionAggregation.Domain/1.0.0": {
+        "runtime": {
+          "TransactionAggregation.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TransactionAggregation.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TransactionAggregation.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
