@@ -1,0 +1,78 @@
+
+# .NET / C#
+
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+
+# Build / Publish output
+
+artifacts/
+publish/
+out/
+
+
+# User-specific files
+
+*.user
+*.suo
+*.userosscache
+*.usersettings
+.vs/
+
+
+# Rider / VS Code
+
+.idea/
+.vscode/
+*.sln.iml
+
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+
+# Configuration (IMPORTANT)
+
+appsettings.json
+appsettings.*.json
+!appsettings.Development.json
+
+# Environment / secrets
+.env
+.env.*
+secrets/
+*.secret
+*.key
+*.pem
+
+
+# Docker
+
+docker-compose.override.yml
+
+
+# Database
+
+*.db
+*.sqlite
+postgres_data/
+
+
+# Test results
+
+TestResults/
+coverage/
+*.coverage
+*.trx
+
+# Misc
+logs/
+tmp/
